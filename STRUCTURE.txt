@@ -1,0 +1,120 @@
+FundAI Project Structure
+========================
+
+/fundai/
+│
+├── 📄 README.md                    # Comprehensive documentation
+├── 📄 QUICKSTART.md                # 5-minute setup guide  
+├── 📄 CLEANUP_SUMMARY.md           # What was removed/changed
+├── 📄 .gitignore                   # Git ignore rules
+│
+├── 🔧 backend/
+│   ├── .env                        # Backend environment variables
+│   ├── requirements.txt            # Python dependencies (46 packages)
+│   └── server.py                   # Main FastAPI application
+│
+└── 🎨 frontend/
+    ├── .env                        # Frontend environment variables
+    ├── .gitignore
+    ├── package.json                # Node dependencies
+    ├── yarn.lock
+    ├── components.json
+    ├── craco.config.js
+    ├── jsconfig.json
+    ├── postcss.config.js
+    ├── tailwind.config.js
+    │
+    ├── plugins/
+    │   ├── health-check/
+    │   │   ├── health-endpoints.js
+    │   │   └── webpack-health-plugin.js
+    │   └── visual-edits/
+    │       ├── babel-metadata-plugin.js
+    │       └── dev-server-setup.js
+    │
+    ├── public/
+    │   ├── index.html
+    │   ├── favicon.ico
+    │   ├── logo192.png
+    │   ├── logo512.png
+    │   ├── manifest.json
+    │   └── robots.txt
+    │
+    └── src/
+        ├── App.js                  # Main React component
+        ├── App.css
+        ├── index.js                # Entry point
+        ├── index.css
+        │
+        ├── components/
+        │   ├── AIChatWidget.js
+        │   ├── AuthModal.js
+        │   ├── Navigation.js
+        │   ├── ProfileModal.js
+        │   │
+        │   ├── Analytics/
+        │   │   ├── CompetitorAnalysis.js
+        │   │   ├── MonteCarloSimulator.js
+        │   │   ├── SuccessPrediction.js
+        │   │   └── index.js
+        │   │
+        │   ├── CreateCampaign/
+        │   │   ├── AIOptimizer.js
+        │   │   ├── CampaignBasics.js
+        │   │   └── RewardTiers.js
+        │   │
+        │   └── ui/                 # 35+ Radix UI components
+        │       ├── accordion.jsx
+        │       ├── alert-dialog.jsx
+        │       ├── avatar.jsx
+        │       ├── button.jsx
+        │       ├── card.jsx
+        │       ├── checkbox.jsx
+        │       ├── dialog.jsx
+        │       ├── dropdown-menu.jsx
+        │       ├── input.jsx
+        │       ├── label.jsx
+        │       ├── progress.jsx
+        │       ├── select.jsx
+        │       ├── separator.jsx
+        │       ├── sheet.jsx
+        │       ├── slider.jsx
+        │       ├── sonner.jsx
+        │       ├── switch.jsx
+        │       ├── tabs.jsx
+        │       ├── textarea.jsx
+        │       ├── toast.jsx
+        │       ├── toaster.jsx
+        │       └── ... (more UI components)
+        │
+        ├── pages/
+        │   ├── HomePage.js
+        │   ├── DiscoverPage.js
+        │   ├── CampaignDetailPage.js
+        │   ├── CreateCampaignPage.js
+        │   ├── MyCampaignsPage.js
+        │   ├── UserDashboard.js
+        │   ├── AdminDashboard.js
+        │   ├── AnalyticsPage.js
+        │   ├── ResetPasswordPage.js
+        │   └── VerifyEmailPage.js
+        │
+        ├── lib/
+        │   ├── supabaseClient.js   # Supabase configuration
+        │   └── utils.js            # Utility functions
+        │
+        ├── hooks/
+        │   └── use-toast.js        # Toast notification hook
+        │
+        └── utils/
+            └── axios.js            # Axios configuration
+
+
+Total Files:
+- Backend: 3 files (1 Python, 2 config)
+- Frontend: ~90 files
+- Documentation: 3 files (README, QUICKSTART, CLEANUP_SUMMARY)
+
+Total Dependencies:
+- Python: 46 essential packages
+- Node: ~60 packages (production-ready)
