@@ -4,19 +4,19 @@
 
 ### Step 1: Install Backend Dependencies
 ```bash
-cd /fundai/backend
+cd /app/backend
 pip install -r requirements.txt
 ```
 
 ### Step 2: Install Frontend Dependencies
 ```bash
-cd /fundai/frontend
+cd /app/frontend
 yarn install
 ```
 
 ### Step 3: Verify Environment Variables
 
-**Backend** (`/fundai/backend/.env`):
+**Backend** (`/app/backend/.env`):
 ```
 ✓ SUPABASE_URL - Already configured
 ✓ SUPABASE_KEY - Already configured
