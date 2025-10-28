@@ -79,7 +79,7 @@ All tables are set up and ready to use.
 ### Backend won't start?
 ```bash
 # Make sure you're in the backend directory
-cd /fundai/backend
+cd /app/backend
 
 # Check if dependencies are installed
 pip list | grep fastapi
@@ -92,7 +92,7 @@ pip install -r requirements.txt
 ### Frontend won't start?
 ```bash
 # Make sure you're in the frontend directory
-cd /fundai/frontend
+cd /app/frontend
 
 # Clear cache and reinstall
 rm -rf node_modules yarn.lock
