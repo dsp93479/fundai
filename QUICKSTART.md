@@ -35,7 +35,7 @@ yarn install
 
 ### Step 4: Start the Backend Server
 ```bash
-cd /fundai/backend
+cd /app/backend
 uvicorn server:app --host 0.0.0.0 --port 8001 --reload
 ```
 
@@ -44,7 +44,7 @@ API documentation: http://localhost:8001/docs
 
 ### Step 5: Start the Frontend (In a New Terminal)
 ```bash
-cd /fundai/frontend
+cd /app/frontend
 yarn start
 ```
 
