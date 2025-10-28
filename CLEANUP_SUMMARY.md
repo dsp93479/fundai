@@ -2,7 +2,7 @@
 
 ## ✨ Project Restructured Successfully!
 
-The project has been moved from `/app/fundai` to `/fundai` and thoroughly cleaned for production deployment.
+The project has been cleaned and organized in `/app` directory (root) for production deployment.
 
 ---
 
