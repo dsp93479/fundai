@@ -1,7 +1,7 @@
 FundAI Project Structure
 ========================
 
-/fundai/
+/app/
 │
 ├── 📄 README.md                    # Comprehensive documentation
 ├── 📄 QUICKSTART.md                # 5-minute setup guide  
