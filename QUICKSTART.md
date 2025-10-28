@@ -25,7 +25,7 @@ yarn install
 ✓ REACT_APP_BACKEND_URL - Set to http://localhost:8001
 ```
 
-**Frontend** (`/fundai/frontend/.env`):
+**Frontend** (`/app/frontend/.env`):
 ```
 ✓ REACT_APP_BACKEND_URL - Set to http://localhost:8001/api
 ✓ REACT_APP_SUPABASE_URL - Already configured
