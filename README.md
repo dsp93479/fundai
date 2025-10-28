@@ -23,7 +23,7 @@ FundAI is a modern crowdfunding platform that leverages AI to help campaign crea
 ## 📁 Project Structure
 
 ```
-/fundai/
+/app/
 ├── backend/
 │   ├── .env                    # Backend environment variables
 │   ├── server.py               # FastAPI application (main backend)
