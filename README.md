@@ -98,7 +98,7 @@ FundAI is a modern crowdfunding platform that leverages AI to help campaign crea
 
 ```bash
 git clone <your-repo-url>
-cd fundai
+cd app
 ```
 
 ### 2. Backend Setup
