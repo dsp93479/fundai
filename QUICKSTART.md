@@ -119,7 +119,7 @@ yarn install
 ## 📁 Project Structure Summary
 
 ```
-/fundai/
+/app/
 ├── backend/
 │   ├── .env              ← Environment variables (configured)
 │   ├── server.py         ← Main FastAPI application
